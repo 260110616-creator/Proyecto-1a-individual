@@ -71,9 +71,63 @@
     </section>
     <section id="problemas">
       <h2>Problemas y pruebas</h2>
+      <h3>Problema 1 y Problema 2</h3>
+  <p>
+    El proyecto incluye dos soluciones desarrolladas en Java con formato decimal
+    <code>Locale.US</code>, cada una con su documentación en <code>README.md</code> y su
+    batería de 10 casos de prueba validados. Para mantener el repositorio limpio, las
+    compilaciones se dirigen a carpetas temporales como <code>/tmp/build-p2</code> sin
+    guardar archivos <code>.class</code> dentro del proyecto.
+  </p>
+
+  <h4>Resumen de pruebas</h4>
+  <ul>
+    <li>
+      <strong>Problema 1:</strong> cuenta con su solución en Java, documentación y 10
+      casos de prueba que cubren valores típicos, decimales y casos límite.
+    </li>
+    <li>
+      <strong>Problema 2 (<code>Problema2.java</code>):</strong> documentado en
+      <code>problemas/problema-2/README.md</code> y verificado con 10 casos en
+      <code>problemas/problema-2/pruebas.md</code>, evaluando precio, condición de
+      estudiante acreditado y catálogo educativo (por ejemplo, precio <code>1</code>,
+      estudiante <code>0</code> y catálogo educativo <code>1</code> con impuesto del
+      <code>8%</code>, <code>0.08</code> de impuesto y <code>1.08</code> de total).
+    </li>
+  </ul>
     </section>
     <section id="resultados">
       <h2>Resultados y conclusión</h2>
+      <h3>Análisis de resultados — Problema 1</h3>
+  <p>
+    A partir de los 10 casos de prueba registrados para el Problema 1, el programa en Java
+    respondió de forma consistente en escenarios típicos, valores decimales con formato
+    <code>Locale.US</code> y casos límite. Los resultados obtenidos coincidieron con los
+    valores esperados calculados manualmente, confirmando que la lógica resuelve correctamente
+    las entradas válidas sin dejar archivos compilados dentro del repositorio.
+  </p>
+
+  <h3>Análisis de resultados — Problema 2</h3>
+  <p>
+    En las 10 pruebas ejecutadas sobre <code>Problema2.java</code> (registradas en
+    <code>problemas/problema-2/pruebas.md</code>), se evaluaron distintos montos de precio,
+    condición de comprador estudiante acreditado y pertenencia al catálogo educativo,
+    incluyendo valores enteros, decimales y el caso límite con precio <code>0</code>. En todos
+    los casos probados, el porcentaje de impuesto, el monto del impuesto y el total a pagar
+    coincidieron con lo esperado (por ejemplo, precio <code>1</code>, estudiante <code>0</code> y
+    catálogo educativo <code>1</code> con impuesto del <code>8%</code>, <code>0.08</code> de
+    impuesto y <code>1.08</code> de total).
+  </p>
+
+  <h3>Conclusión general</h3>
+  <p>
+    La validación conjunta mediante las baterías de 10 casos de prueba de ambos problemas
+    demuestra que las soluciones implementadas son precisas, confiables y reproducibles al
+    compilarse en <code>/tmp/build-p2</code>. El trabajo en ramas por tarea y la documentación
+    en Markdown permitieron verificar cada cálculo antes de integrar los cambios a
+    <code>main</code>, dejando una base sólida para los estilos, la presentación y la entrega
+    final del proyecto.
+  </p>
     </section>
   </main>
   <footer>

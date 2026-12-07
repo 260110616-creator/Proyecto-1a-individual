@@ -4,7 +4,7 @@
 | T02 | `estructura/base` | Anahí | `260110616-creator` | Anahí | Agregado | [PR #2](https://github.com/260110616-creator/Proyecto-1a-individual/pull/2) |
 | T03 | `web/planteamiento` | Anahí | `260110616-creator` | Anahí | Agregado | [PR #3](https://github.com/260110616-creator/Proyecto-1a-individual/pull/3) |
 | T04 | `web/metodologia` | Anahí | `260110616-creator` | Anahí | Agregado | [PR #4](https://github.com/260110616-creator/Proyecto-1a-individual/pull/4) |
-| T05 | `web/integrantes` | Anahí | `260110616-creator` | Anahí | Agregado | [PR #5](ttps://github.com/260110616-creator/Proyecto-1a-individual/pull/5) |
+| T05 | `web/integrantes` | Anahí | `260110616-creator` | Anahí | Agregado | [PR #5](https://github.com/260110616-creator/Proyecto-1a-individual/pull/5) |
 | T06 | `java/problema-1` | Anahí | `260110616-creator` | Anahí | Agregado | [PR #6](https://github.com/260110616-creator/Proyecto-1a-individual/pull/6) |
 | T07 | `docs/problema-1` | Anahí | `260110616-creator` | Anahí | Agregado | [PR #7](https://github.com/260110616-creator/Proyecto-1a-individual/pull/7) |
 | T08 | `pruebas/problema-1` | Anahí | `260110616-creator` | Anahí | Agregado | [PR #8](https://github.com/260110616-creator/Proyecto-1a-individual/pull/8) |
